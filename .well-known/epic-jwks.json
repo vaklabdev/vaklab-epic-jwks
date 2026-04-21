@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "vaklab-epic-2026",
+      "n": "wOQ8PhwppSGU8qK2ZrZtOXeNq5Qkj5pEmWr7lWF2Abt0zqWe603lwP6BQb4tSHFyvaMkBI3HIXYdb7AA0gRQP6gSYYOHhUUgeyseArCTrNNVfWW03ifFpPNltAe7qDyu76FFtgsT9AI34TVi34suDkrQgZ7YeD-wLGm_01y7bmlAUO5JqN_yg5k6hlX1we2jU1P5QgGSMOhlL_QI1LFAX2093mfyFM_Dj04xkWqpclUbyo9mWekEhrwTMP3k1D583jcEmhbJde9pbFXydj7PfGnQZw_q3f55q8HR0PQaI1fIHMbpPPv7ktrIMB45l3bsVsnTKlPMmOeWVT-6iS3JiQ",
+      "e": "AQAB"
+    }
+  ]
+}
